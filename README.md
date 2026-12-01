@@ -26,13 +26,13 @@ Total: **101,416** lines of code across **503** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.1 / 10**
+Overall score: **5.3 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Code-Review** (0/10) — Found 0/6 approved changesets -- score normalized to 0
+- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,631 · **Forks**: 424 · **Open issues**: 839 · **Contributors**: 61
+- **Stars**: 5,638 · **Forks**: 425 · **Open issues**: 840 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 708 · **Open PRs**: 32 · **Closed issues**: 694 · **Open issues**: 145 · **Commits**: 4899
+- **Releases**: 64 · **Merged PRs**: 708 · **Open PRs**: 34 · **Closed issues**: 694 · **Open issues**: 146 · **Commits**: 4899
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 9 | 0 | 4 | 6 | 27 |
-| last60d | 2026-10-01 | 0 | 15 | 3 | 7 | 9 | 36 |
-| 90d | 2026-09-01 | 1 | 24 | 3 | 9 | 11 | 40 |
-| last180d | 2026-06-03 | 3 | 46 | 8 | 15 | 16 | 91 |
-| 360d | 2025-12-05 | 7 | 109 | 14 | 31 | 21 | 168 |
-| last720d | 2024-12-10 | 12 | 320 | 21 | 67 | 42 | 1191 |
+| 30d | 2026-11-01 | 0 | 9 | 2 | 4 | 7 | 27 |
+| last60d | 2026-10-02 | 0 | 15 | 5 | 7 | 10 | 36 |
+| 90d | 2026-09-02 | 1 | 24 | 5 | 9 | 12 | 40 |
+| last180d | 2026-06-04 | 3 | 46 | 10 | 15 | 17 | 91 |
+| 360d | 2025-12-06 | 7 | 106 | 16 | 31 | 22 | 168 |
+| last720d | 2024-12-11 | 12 | 320 | 23 | 67 | 43 | 1191 |
 
 ## Release assets
 
@@ -94,6 +94,25 @@ Lowest-scoring checks:
 | [qpdf-12.4.2.tar.gz.asc](https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2.tar.gz.asc) | 833 B | `other` |
 | [vcpkg.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.2/vcpkg.zip) | 186.9 MiB | `other` |
 
+## Distribution status
+
+Reported by **245** distros on [repology.org](https://repology.org/project/qpdf). **74** are ✅ on the latest upstream release, **157** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `12.4.2` | ✅ latest |
+| Debian 14 | `12.4.2` | ✅ latest |
+| Debian 13 | `12.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `12.3.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `11.9.0` | ⚠️ outdated |
+| Arch | `12.4.2` | ✅ latest |
+| Homebrew | `12.4.2` | ✅ latest |
+| Fedora rawhide | `12.4.2` | ✅ latest |
+| Nix unstable | `12.4.2` | ✅ latest |
+| Void | `12.4.2` | ✅ latest |
+| Alpine edge | `12.4.2` | ✅ latest |
+| openSUSE Tumbleweed | `12.4.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `qpdf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +122,4 @@ Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:11:33Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:09:23Z._

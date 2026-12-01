@@ -26,13 +26,13 @@ x install qpdf
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.1 / 10**
+总评分: **5.3 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Code-Review** (0/10) — Found 0/6 approved changesets -- score normalized to 0
+- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install qpdf
 
 ## 流行度
 
-- **Star**: 5,631 · **Fork**: 424 · **开放 issue**: 839 · **贡献者**: 61
+- **Star**: 5,638 · **Fork**: 425 · **开放 issue**: 840 · **贡献者**: 61
 
 ## 累计统计
 
-- **发布数**: 64 · **已合并 PR**: 708 · **开放 PR**: 32 · **已关闭 issue**: 694 · **开放 issue**: 145 · **提交数**: 4899
+- **发布数**: 64 · **已合并 PR**: 708 · **开放 PR**: 34 · **已关闭 issue**: 694 · **开放 issue**: 146 · **提交数**: 4899
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 9 | 0 | 4 | 6 | 27 |
-| last60d | 2026-10-01 | 0 | 15 | 3 | 7 | 9 | 36 |
-| 90d | 2026-09-01 | 1 | 24 | 3 | 9 | 11 | 40 |
-| last180d | 2026-06-03 | 3 | 46 | 8 | 15 | 16 | 91 |
-| 360d | 2025-12-05 | 7 | 109 | 14 | 31 | 21 | 168 |
-| last720d | 2024-12-10 | 12 | 320 | 21 | 67 | 42 | 1191 |
+| 30d | 2026-11-01 | 0 | 9 | 2 | 4 | 7 | 27 |
+| last60d | 2026-10-02 | 0 | 15 | 5 | 7 | 10 | 36 |
+| 90d | 2026-09-02 | 1 | 24 | 5 | 9 | 12 | 40 |
+| last180d | 2026-06-04 | 3 | 46 | 10 | 15 | 17 | 91 |
+| 360d | 2025-12-06 | 7 | 106 | 16 | 31 | 22 | 168 |
+| last720d | 2024-12-11 | 12 | 320 | 23 | 67 | 43 | 1191 |
 
 ## Release 资产
 
@@ -94,6 +94,25 @@ x install qpdf
 | [qpdf-12.4.2.tar.gz.asc](https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2.tar.gz.asc) | 833 B | `other` |
 | [vcpkg.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.2/vcpkg.zip) | 186.9 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/qpdf) 上共有 **245** 个发行版报告此项目。**74** 个 ✅ 已是最新上游版本，**157** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `12.4.2` | ✅ latest |
+| Debian 14 | `12.4.2` | ✅ latest |
+| Debian 13 | `12.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `12.3.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `11.9.0` | ⚠️ outdated |
+| Arch | `12.4.2` | ✅ latest |
+| Homebrew | `12.4.2` | ✅ latest |
+| Fedora rawhide | `12.4.2` | ✅ latest |
+| Nix unstable | `12.4.2` | ✅ latest |
+| Void | `12.4.2` | ✅ latest |
+| Alpine edge | `12.4.2` | ✅ latest |
+| openSUSE Tumbleweed | `12.4.2` | ✅ latest |
+
 ## 改进这些数据
 
 qpdf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `qpdf` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +122,4 @@ qpdf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T07:11:34Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:09:24Z._
