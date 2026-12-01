@@ -1,69 +1,35 @@
-- repo: kiss_community
-  subrepo: community
-  srcname: qpdf
-  visiblename: qpdf
-  version: 12.4.2
-  origversion: null
-  status: newest
-  maintainers:
-    - cedric@vouivre.org
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 12.4.2
-  origversion: 12.4.2-2
-  status: newest
-  summary: 'QPDF: A Content-Preserving PDF Transformation System'
-  licenses:
-    - Apache-2.0
-    - Artistic-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 12.4.2
-  origversion: 12.4.2-2
-  status: newest
-  summary: 'QPDF: A Content-Preserving PDF Transformation System'
-  licenses:
-    - Apache-2.0
-    - Artistic-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: qpdf
-  binname: qpdf-docs
-  visiblename: qpdf-docs
-  version: 12.4.2
-  origversion: 12.4.2-2
-  status: newest
-  summary: 'QPDF: A Content-Preserving PDF Transformation System (documentation)'
-  licenses:
-    - Apache-2.0
-    - Artistic-2.0
-- repo: pld
-  srcname: qpdf
-  visiblename: qpdf
-  version: 12.4.2
-  origversion: 12.4.2-1
-  status: newest
-- repo: pureos_amber
-  subrepo: amber/main
+- repo: ubuntu_26_04
+  subrepo: resolute/main
   srcname: qpdf
   binnames:
+    - libqpdf30
     - libqpdf-dev
-    - libqpdf21
     - qpdf
+    - qpdf-doc
   visiblename: qpdf
-  version: 8.4.0
-  origversion: 8.4.0-2
+  version: 12.3.2
+  origversion: 12.3.2-1
   status: outdated
   maintainers:
     - qjb@debian.org
   categories:
-    - libdevel
+    - libs
+- repo: ubuntu_26_10
+  subrepo: stonking/main
+  srcname: qpdf
+  binnames:
+    - libqpdf30
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.4.1
+  origversion: 12.4.1-1
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+  categories:
+    - libs
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: qpdf
@@ -79,20 +45,6 @@
     - qjb@debian.org
   categories:
     - libdevel
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: qpdf
-  binnames:
-    - libqpdf30
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.2.0
-  origversion: 12.2.0-1+apertis0
-  status: outdated
-  maintainers:
-    - qjb@debian.org
 - repo: pureos_landing
   subrepo: landing/main
   srcname: qpdf
@@ -109,60 +61,6 @@
     - qjb@debian.org
   categories:
     - libdevel
-- repo: cygwin
-  srcname: qpdf
-  binname: libqpdf29
-  visiblename: libqpdf29
-  version: 12.4.2
-  origversion: 12.4.2-1
-  status: newest
-  summary: PDF transformation tool
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - Apache-2.0
-  categories:
-    - Graphics
-- repo: parabola
-  subrepo: extra
-  srcname: qpdf
-  binname: qpdf-docs
-  visiblename: qpdf-docs
-  version: 12.4.2
-  origversion: 12.4.2-1
-  status: newest
-  summary: 'QPDF: A Content-Preserving PDF Transformation System (documentation)'
-  licenses:
-    - Apache-2.0
-    - Artistic-2.0
-- repo: pardus_21
-  subrepo: main
-  srcname: qpdf
-  binnames:
-    - libqpdf28
-    - libqpdf-dev
-    - qpdf
-  visiblename: qpdf
-  version: 10.1.0
-  origversion: 10.1.0-1
-  status: outdated
-  maintainers:
-    - qjb@debian.org
-  categories:
-    - text
-- repo: apertis_v2024
-  subrepo: v2024/development
-  srcname: qpdf
-  binnames:
-    - libqpdf29
-    - libqpdf-dev
-    - qpdf
-  visiblename: qpdf
-  version: 11.3.0
-  origversion: 11.3.0-1+deb12u1+apertis0
-  status: outdated
-  maintainers:
-    - qjb@debian.org
 - repo: raspbian_oldstable
   subrepo: main
   srcname: qpdf
@@ -173,22 +71,6 @@
   visiblename: qpdf
   version: 11.3.0
   origversion: 11.3.0-1+deb12u1
-  status: outdated
-  maintainers:
-    - qjb@debian.org
-  categories:
-    - text
-- repo: parrot
-  subrepo: parrot/main
-  srcname: qpdf
-  binnames:
-    - libqpdf30
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.2.0
-  origversion: 12.2.0-1
   status: outdated
   maintainers:
     - qjb@debian.org
@@ -226,6 +108,113 @@
     - qjb@debian.org
   categories:
     - text
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: qpdf
+  binnames:
+    - qpdf
+    - qpdf-libs
+    - qpdf-devel
+    - qpdf-doc
+    - qpdf-debuginfo
+    - qpdf-debugsource
+  visiblename: qpdf
+  version: 10.3.1
+  origversion: 10.3.1-4.el9_0.1
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  licenses:
+    - (Artistic 2.0 or ASL 2.0) and MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: qpdf
+  binnames:
+    - qpdf
+    - qpdf-libs
+    - qpdf-devel
+    - qpdf-doc
+    - qpdf-debuginfo
+    - qpdf-debugsource
+  visiblename: qpdf
+  version: 10.3.1
+  origversion: 10.3.1-6.el9
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  licenses:
+    - (Artistic 2.0 or ASL 2.0) and MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: qpdf
+  binnames:
+    - qpdf
+    - qpdf-libs
+    - qpdf-devel
+    - qpdf-doc
+    - qpdf-debuginfo
+    - qpdf-debugsource
+  visiblename: qpdf
+  version: 10.3.1
+  origversion: 10.3.1-7.el9
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  licenses:
+    - (Artistic 2.0 or ASL 2.0) and MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: qpdf
+  binnames:
+    - qpdf
+    - qpdf-libs
+    - qpdf-devel
+    - qpdf-doc
+    - qpdf-debuginfo
+    - qpdf-debugsource
+  visiblename: qpdf
+  version: 10.3.1
+  origversion: 10.3.1-4.el9
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  licenses:
+    - (Artistic 2.0 or ASL 2.0) and MIT
+  categories:
+    - Unspecified
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: qpdf
+  binname: qpdf-docs
+  visiblename: qpdf-docs
+  version: 12.4.2
+  origversion: 12.4.2-2
+  status: newest
+  summary: 'QPDF: A Content-Preserving PDF Transformation System (documentation)'
+  licenses:
+    - Apache-2.0
+    - Artistic-2.0
+- repo: apertis_v2024
+  subrepo: v2024/development
+  srcname: qpdf
+  binnames:
+    - libqpdf29
+    - libqpdf-dev
+    - qpdf
+  visiblename: qpdf
+  version: 11.3.0
+  origversion: 11.3.0-1+deb12u1+apertis0
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+- repo: pld
+  srcname: qpdf
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: 12.4.2-1
+  status: newest
 - repo: aerynos
   srcname: qpdf
   visiblename: qpdf
@@ -256,383 +245,318 @@
     - (Artistic 2.0 or ASL 2.0) and MIT
   categories:
     - Unspecified
-- repo: alpine_3_17
+- repo: alpine_3_18
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 11.3.0
+  origversion: 11.3.0-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-dev
+  visiblename: qpdf-dev
+  version: 11.3.0
+  origversion: 11.3.0-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-doc
+  visiblename: qpdf-doc
+  version: 11.3.0
+  origversion: 11.3.0-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-fix-qdf
+  visiblename: qpdf-fix-qdf
+  version: 11.3.0
+  origversion: 11.3.0-r0
+  status: outdated
+  summary: Repair PDF files in QDF form after editing
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
   subrepo: community
   srcname: qpdf
   binname: qpdf-libs
   visiblename: qpdf-libs
-  version: 11.2.0
-  origversion: 11.2.0-r0
+  version: 11.3.0
+  origversion: 11.3.0-r0
   status: outdated
   summary: Command-line tools and library for transforming PDF files (libraries)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-fix-qdf
-  visiblename: qpdf-fix-qdf
-  version: 11.2.0
-  origversion: 11.2.0-r0
-  status: outdated
-  summary: Repair PDF files in QDF form after editing
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
+- repo: alpine_3_19
   subrepo: community
   srcname: qpdf
   binname: qpdf
   visiblename: qpdf
-  version: 11.2.0
-  origversion: 11.2.0-r0
+  version: 11.6.3
+  origversion: 11.6.3-r0
   status: outdated
   summary: Command-line tools and library for transforming PDF files
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-doc
-  visiblename: qpdf-doc
-  version: 11.2.0
-  origversion: 11.2.0-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
+- repo: alpine_3_19
   subrepo: community
   srcname: qpdf
   binname: qpdf-dev
   visiblename: qpdf-dev
-  version: 11.2.0
-  origversion: 11.2.0-r0
+  version: 11.6.3
+  origversion: 11.6.3-r0
   status: outdated
   summary: Command-line tools and library for transforming PDF files (development files)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 11.3.0
-  origversion: 11.3.0-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-dev
-  visiblename: qpdf-dev
-  version: 11.3.0
-  origversion: 11.3.0-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
+- repo: alpine_3_19
   subrepo: community
   srcname: qpdf
   binname: qpdf-doc
   visiblename: qpdf-doc
-  version: 11.3.0
-  origversion: 11.3.0-r0
+  version: 11.6.3
+  origversion: 11.6.3-r0
   status: outdated
   summary: Command-line tools and library for transforming PDF files (documentation)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_18
+- repo: alpine_3_19
   subrepo: community
   srcname: qpdf
   binname: qpdf-fix-qdf
   visiblename: qpdf-fix-qdf
-  version: 11.3.0
-  origversion: 11.3.0-r0
+  version: 11.6.3
+  origversion: 11.6.3-r0
   status: outdated
   summary: Repair PDF files in QDF form after editing
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: apertis_v2025
-  subrepo: v2025/development
+- repo: alpine_3_19
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-libs
+  visiblename: qpdf-libs
+  version: 11.6.3
+  origversion: 11.6.3-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-dev
+  visiblename: qpdf-dev
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-doc
+  visiblename: qpdf-doc
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-fix-qdf
+  visiblename: qpdf-fix-qdf
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Repair PDF files in QDF form after editing
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-libs
+  visiblename: qpdf-libs
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-dev
+  visiblename: qpdf-dev
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-doc
+  visiblename: qpdf-doc
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-fix-qdf
+  visiblename: qpdf-fix-qdf
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Repair PDF files in QDF form after editing
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-libs
+  visiblename: qpdf-libs
+  version: 11.9.1
+  origversion: 11.9.1-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 12.2.0
+  origversion: 12.2.0-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-dev
+  visiblename: qpdf-dev
+  version: 12.2.0
+  origversion: 12.2.0-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (development files)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: qpdf
+  binname: qpdf-doc
+  visiblename: qpdf-doc
+  version: 12.2.0
+  origversion: 12.2.0-r0
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: apertis_v2023
+  subrepo: v2023/development
   srcname: qpdf
   binnames:
-    - libqpdf29
+    - libqpdf28
     - libqpdf-dev
     - qpdf
   visiblename: qpdf
-  version: 11.3.0
-  origversion: 11.3.0-1+deb12u1+apertis0
+  version: 10.1.0
+  origversion: 10.1.0-1apertis0
   status: outdated
   maintainers:
     - qjb@debian.org
-- repo: alpine_3_18
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-libs
-  visiblename: qpdf-libs
-  version: 11.3.0
-  origversion: 11.3.0-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 11.6.3
-  origversion: 11.6.3-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-dev
-  visiblename: qpdf-dev
-  version: 11.6.3
-  origversion: 11.6.3-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-doc
-  visiblename: qpdf-doc
-  version: 11.6.3
-  origversion: 11.6.3-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-fix-qdf
-  visiblename: qpdf-fix-qdf
-  version: 11.6.3
-  origversion: 11.6.3-r0
-  status: outdated
-  summary: Repair PDF files in QDF form after editing
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-libs
-  visiblename: qpdf-libs
-  version: 11.6.3
-  origversion: 11.6.3-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-dev
-  visiblename: qpdf-dev
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-doc
-  visiblename: qpdf-doc
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-fix-qdf
-  visiblename: qpdf-fix-qdf
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Repair PDF files in QDF form after editing
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-libs
-  visiblename: qpdf-libs
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-dev
-  visiblename: qpdf-dev
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-doc
-  visiblename: qpdf-doc
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-fix-qdf
-  visiblename: qpdf-fix-qdf
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Repair PDF files in QDF form after editing
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-libs
-  visiblename: qpdf-libs
-  version: 11.9.1
-  origversion: 11.9.1-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-dev
-  visiblename: qpdf-dev
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (development files)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: qpdf
-  binname: qpdf-doc
-  visiblename: qpdf-doc
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_22
   subrepo: community
   srcname: qpdf
@@ -646,20 +570,6 @@
     - cielesti@protonmail.com
   licenses:
     - Apache-2.0
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: qpdf
-  binnames:
-    - libqpdf30
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.2.0
-  origversion: 12.2.0-1+apertis0
-  status: outdated
-  maintainers:
-    - qjb@debian.org
 - repo: alpine_3_22
   subrepo: community
   srcname: qpdf
@@ -918,16 +828,44 @@
     - fallback-mnt-aosc@repology
   categories:
     - libs
-- repo: apertis_v2023
-  subrepo: v2023/development
+- repo: apertis_v2025
+  subrepo: v2025/development
   srcname: qpdf
   binnames:
-    - libqpdf28
+    - libqpdf29
     - libqpdf-dev
     - qpdf
   visiblename: qpdf
-  version: 10.1.0
-  origversion: 10.1.0-1apertis0
+  version: 11.3.0
+  origversion: 11.3.0-1+deb12u1+apertis0
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: qpdf
+  binnames:
+    - libqpdf30
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.2.0
+  origversion: 12.2.0-1+apertis0
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: qpdf
+  binnames:
+    - libqpdf30
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.2.0
+  origversion: 12.2.0-1+apertis0
   status: outdated
   maintainers:
     - qjb@debian.org
@@ -1042,6 +980,32 @@
     - (Artistic 2.0 or ASL 2.0) and MIT
   categories:
     - Unspecified
+- repo: crux_38
+  subrepo: opt
+  srcname: qpdf
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: null
+  status: newest
+  summary: Utility that does structural, content-preserving transformations on PDF files
+  maintainers:
+    - jue@crux.nu
+- repo: ubuntu_25_10
+  subrepo: questing/main
+  srcname: qpdf
+  binnames:
+    - libqpdf30
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+  categories:
+    - libs
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: qpdf
@@ -1084,20 +1048,6 @@
     - Apache-2.0 OR Artistic-2.0
   categories:
     - Unspecified
-- repo: cygwin
-  srcname: qpdf
-  binname: libqpdf30
-  visiblename: libqpdf30
-  version: 12.4.2
-  origversion: 12.4.2-1
-  status: newest
-  summary: PDF transformation tool
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - Apache-2.0
-  categories:
-    - Graphics
 - repo: centos_stream_10
   subrepo: AppStream
   srcname: qpdf
@@ -1124,9 +1074,9 @@
   srcname: qpdf
   binname: qpdf
   visiblename: qpdf
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
+  version: 12.4.2
+  origversion: 12.4.2-r0
+  status: newest
   summary: Command-line tool and C++ library for PDF files
   licenses:
     - Apache-2.0
@@ -1135,9 +1085,9 @@
   srcname: qpdf
   binname: qpdf-devel
   visiblename: qpdf-devel
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
+  version: 12.4.2
+  origversion: 12.4.2-r0
+  status: newest
   summary: Command-line tool and C++ library for PDF files (development files)
   licenses:
     - Apache-2.0
@@ -1146,9 +1096,9 @@
   srcname: qpdf
   binname: qpdf-devel-static
   visiblename: qpdf-devel-static
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
+  version: 12.4.2
+  origversion: 12.4.2-r0
+  status: newest
   summary: Command-line tool and C++ library for PDF files (development files) (static libraries)
   licenses:
     - Apache-2.0
@@ -1157,9 +1107,9 @@
   srcname: qpdf
   binname: qpdf-doc
   visiblename: qpdf-doc
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
+  version: 12.4.2
+  origversion: 12.4.2-r0
+  status: newest
   summary: Command-line tool and C++ library for PDF files (documentation)
   licenses:
     - Apache-2.0
@@ -1168,9 +1118,9 @@
   srcname: qpdf
   binname: qpdf-libs
   visiblename: qpdf-libs
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
+  version: 12.4.2
+  origversion: 12.4.2-r0
+  status: newest
   summary: Command-line tool and C++ library for PDF files (libraries)
   licenses:
     - Apache-2.0
@@ -1179,9 +1129,9 @@
   srcname: qpdf
   binname: qpdf-man
   visiblename: qpdf-man
-  version: 12.2.0
-  origversion: 12.2.0-r0
-  status: outdated
+  version: 12.4.2
+  origversion: 12.4.2-r0
+  status: newest
   summary: Command-line tool and C++ library for PDF files (manual pages)
   licenses:
     - Apache-2.0
@@ -1217,16 +1167,18 @@
   summary: Utility that does structural, content-preserving transformations on PDF files
   maintainers:
     - jue@crux.nu
-- repo: crux_38
-  subrepo: opt
+- repo: parabola
+  subrepo: extra
   srcname: qpdf
+  binname: qpdf
   visiblename: qpdf
   version: 12.4.2
-  origversion: null
+  origversion: 12.4.2-1
   status: newest
-  summary: Utility that does structural, content-preserving transformations on PDF files
-  maintainers:
-    - jue@crux.nu
+  summary: 'QPDF: A Content-Preserving PDF Transformation System'
+  licenses:
+    - Apache-2.0
+    - Artistic-2.0
 - repo: cygwin
   srcname: qpdf
   binname: libqpdf-devel
@@ -1245,6 +1197,34 @@
   srcname: qpdf
   binname: libqpdf28
   visiblename: libqpdf28
+  version: 12.4.2
+  origversion: 12.4.2-1
+  status: newest
+  summary: PDF transformation tool
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - Apache-2.0
+  categories:
+    - Graphics
+- repo: cygwin
+  srcname: qpdf
+  binname: libqpdf29
+  visiblename: libqpdf29
+  version: 12.4.2
+  origversion: 12.4.2-1
+  status: newest
+  summary: PDF transformation tool
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - Apache-2.0
+  categories:
+    - Graphics
+- repo: cygwin
+  srcname: qpdf
+  binname: libqpdf30
+  visiblename: libqpdf30
   version: 12.4.2
   origversion: 12.4.2-1
   status: newest
@@ -1426,98 +1406,6 @@
     - (Artistic 2.0 or ASL 2.0) and MIT
   categories:
     - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-    - qpdf-debuginfo
-    - qpdf-debugsource
-  visiblename: qpdf
-  version: 10.3.1
-  origversion: 10.3.1-4.el9_0.1
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - (Artistic 2.0 or ASL 2.0) and MIT
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-    - qpdf-debuginfo
-    - qpdf-debugsource
-  visiblename: qpdf
-  version: 10.3.1
-  origversion: 10.3.1-6.el9
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - (Artistic 2.0 or ASL 2.0) and MIT
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-    - qpdf-debuginfo
-    - qpdf-debugsource
-  visiblename: qpdf
-  version: 10.3.1
-  origversion: 10.3.1-7.el9
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - (Artistic 2.0 or ASL 2.0) and MIT
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-    - qpdf-debuginfo
-    - qpdf-debugsource
-  visiblename: qpdf
-  version: 10.3.1
-  origversion: 10.3.1-4.el9
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - (Artistic 2.0 or ASL 2.0) and MIT
-  categories:
-    - Unspecified
-- repo: kali_rolling
-  subrepo: main
-  srcname: qpdf
-  binnames:
-    - libqpdf30
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.4.2
-  origversion: 12.4.2-1
-  status: newest
-  maintainers:
-    - qjb@debian.org
-  categories:
-    - text
 - repo: exherbo
   subrepo: arbor
   srcname: app-text/qpdf
@@ -1530,44 +1418,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-text
-- repo: fedora_39
-  subrepo: updates
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-    - qpdf-debuginfo
-    - qpdf-debugsource
-  visiblename: qpdf
-  version: 11.6.4
-  origversion: 11.6.4-2.fc39
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - Apache-2.0 OR Artistic-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-    - qpdf-debuginfo
-    - qpdf-debugsource
-  visiblename: qpdf
-  version: 11.6.1
-  origversion: 11.6.1-1.fc39
-  status: legacy
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - Apache-2.0 OR Artistic-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: qpdf
@@ -1581,23 +1431,6 @@
   visiblename: qpdf
   version: 11.9.1
   origversion: 11.9.1-1.fc40
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - Apache-2.0 OR Artistic-2.0
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-  visiblename: qpdf
-  version: 11.9.1
-  origversion: 11.9.1-2.fc41
   status: outdated
   summary: Command-line tools and library for transforming PDF files
   licenses:
@@ -1621,22 +1454,23 @@
     - Apache-2.0 OR Artistic-2.0
   categories:
     - Unspecified
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: fedora_41
+  subrepo: release
   srcname: qpdf
   binnames:
-    - libqpdf30
-    - libqpdf-dev
     - qpdf
+    - qpdf-libs
+    - qpdf-devel
     - qpdf-doc
   visiblename: qpdf
-  version: 12.2.0
-  origversion: 12.2.0-1
+  version: 11.9.1
+  origversion: 11.9.1-2.fc41
   status: outdated
-  maintainers:
-    - qjb@debian.org
+  summary: Command-line tools and library for transforming PDF files
+  licenses:
+    - Apache-2.0 OR Artistic-2.0
   categories:
-    - text
+    - Unspecified
 - repo: fedora_42
   subrepo: release
   srcname: qpdf
@@ -1648,23 +1482,6 @@
   visiblename: qpdf
   version: 11.10.1
   origversion: 11.10.1-1.fc42
-  status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  licenses:
-    - Apache-2.0 OR Artistic-2.0
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: updates
-  srcname: qpdf
-  binnames:
-    - qpdf
-    - qpdf-libs
-    - qpdf-devel
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.3.2
-  origversion: 12.3.2-1.fc43
   status: outdated
   summary: Command-line tools and library for transforming PDF files
   licenses:
@@ -1688,6 +1505,23 @@
     - Apache-2.0 OR Artistic-2.0
   categories:
     - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: qpdf
+  binnames:
+    - qpdf
+    - qpdf-libs
+    - qpdf-devel
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.3.2
+  origversion: 12.3.2-1.fc43
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  licenses:
+    - Apache-2.0 OR Artistic-2.0
+  categories:
+    - Unspecified
 - repo: fedora_44
   subrepo: release
   srcname: qpdf
@@ -1705,19 +1539,6 @@
     - Apache-2.0 OR Artistic-2.0
   categories:
     - Unspecified
-- repo: kaos
-  subrepo: main
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 12.4.2
-  origversion: 12.4.2-1
-  status: newest
-  summary: 'QPDF: A Content-Preserving PDF Transformation System'
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - custom:Artistic-2.0
 - repo: fedora_45
   subrepo: updates
   srcname: qpdf
@@ -1752,6 +1573,30 @@
     - Apache-2.0 OR Artistic-2.0
   categories:
     - Unspecified
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: qpdf
+  binname: qpdf-docs
+  visiblename: qpdf-docs
+  version: 12.4.2
+  origversion: 12.4.2-2
+  status: newest
+  summary: 'QPDF: A Content-Preserving PDF Transformation System (documentation)'
+  licenses:
+    - Apache-2.0
+    - Artistic-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: 12.4.2-2
+  status: newest
+  summary: 'QPDF: A Content-Preserving PDF Transformation System'
+  licenses:
+    - Apache-2.0
+    - Artistic-2.0
 - repo: fedora_rawhide
   subrepo: development
   srcname: qpdf
@@ -1774,7 +1619,7 @@
   binname: qpdf
   visiblename: print/qpdf
   version: 11.10.1
-  origversion: 11.10.1,2
+  origversion: 11.10.1_1,2
   status: outdated
   summary: Command-line tools for transforming and inspecting PDF documents
   maintainers:
@@ -1833,6 +1678,44 @@
   origversion: null
   status: newest
   summary: Tools for and transforming and inspecting PDF files
+- repo: kali_rolling
+  subrepo: main
+  srcname: qpdf
+  binnames:
+    - libqpdf30
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: 12.4.2-1
+  status: newest
+  maintainers:
+    - qjb@debian.org
+  categories:
+    - text
+- repo: kaos
+  subrepo: main
+  srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: 12.4.2-1
+  status: newest
+  summary: 'QPDF: A Content-Preserving PDF Transformation System'
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - custom:Artistic-2.0
+- repo: kiss_community
+  subrepo: community
+  srcname: qpdf
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: null
+  status: newest
+  maintainers:
+    - cedric@vouivre.org
 - repo: liguros_stable
   srcname: app-text/qpdf
   visiblename: app-text/qpdf
@@ -1955,18 +1838,6 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: qpdf
-  binname: qpdf-docs
-  visiblename: qpdf-docs
-  version: 12.4.2
-  origversion: 12.4.2-2
-  status: newest
-  summary: 'QPDF: A Content-Preserving PDF Transformation System (documentation)'
-  licenses:
-    - Apache-2.0
-    - Artistic-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: qpdf
   binname: qpdf
   visiblename: qpdf
   version: 12.4.2
@@ -1976,7 +1847,7 @@
   licenses:
     - Apache-2.0
     - Artistic-2.0
-- repo: manjaro_testing
+- repo: manjaro_stable
   subrepo: extra
   srcname: qpdf
   binname: qpdf-docs
@@ -1985,6 +1856,18 @@
   origversion: 12.4.2-2
   status: newest
   summary: 'QPDF: A Content-Preserving PDF Transformation System (documentation)'
+  licenses:
+    - Apache-2.0
+    - Artistic-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: 12.4.2-2
+  status: newest
+  summary: 'QPDF: A Content-Preserving PDF Transformation System'
   licenses:
     - Apache-2.0
     - Artistic-2.0
@@ -2096,15 +1979,6 @@
     - ajacoutot@openbsd.org
   categories:
     - print
-- repo: pclinuxos
-  srcname: qpdf
-  visiblename: qpdf
-  version: 11.9.1
-  origversion: 11.9.1-1pclos2025
-  status: outdated
-  summary: Inspect and manipulate PDF files
-  categories:
-    - Office
 - repo: openeuler_24_03_lts
   srcname: qpdf
   binnames:
@@ -2318,15 +2192,71 @@
 - repo: parabola
   subrepo: extra
   srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
+  binname: qpdf-docs
+  visiblename: qpdf-docs
   version: 12.4.2
   origversion: 12.4.2-1
   status: newest
-  summary: 'QPDF: A Content-Preserving PDF Transformation System'
+  summary: 'QPDF: A Content-Preserving PDF Transformation System (documentation)'
   licenses:
     - Apache-2.0
     - Artistic-2.0
+- repo: pardus_21
+  subrepo: main
+  srcname: qpdf
+  binnames:
+    - libqpdf28
+    - libqpdf-dev
+    - qpdf
+  visiblename: qpdf
+  version: 10.1.0
+  origversion: 10.1.0-1
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+  categories:
+    - text
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: qpdf
+  binnames:
+    - libqpdf30
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+  categories:
+    - text
+- repo: parrot
+  subrepo: parrot/main
+  srcname: qpdf
+  binnames:
+    - libqpdf30
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 12.2.0
+  origversion: 12.2.0-1
+  status: outdated
+  maintainers:
+    - qjb@debian.org
+  categories:
+    - text
+- repo: pclinuxos
+  srcname: qpdf
+  visiblename: qpdf
+  version: 11.9.1
+  origversion: 11.9.1-1pclos2025
+  status: outdated
+  summary: Inspect and manipulate PDF files
+  categories:
+    - Office
 - repo: pisi_main
   subrepo: main
   srcname: office/misc/qpdf
@@ -2654,22 +2584,6 @@
   categories:
     - libs
 - repo: ubuntu_25_10
-  subrepo: questing/main
-  srcname: qpdf
-  binnames:
-    - libqpdf30
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.2.0
-  origversion: 12.2.0-1
-  status: outdated
-  maintainers:
-    - qjb@debian.org
-  categories:
-    - libs
-- repo: ubuntu_25_10
   subrepo: questing-updates/main
   srcname: qpdf
   binnames:
@@ -2683,38 +2597,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - libs
-- repo: ubuntu_26_04
-  subrepo: resolute/main
-  srcname: qpdf
-  binnames:
-    - libqpdf30
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.3.2
-  origversion: 12.3.2-1
-  status: outdated
-  maintainers:
-    - qjb@debian.org
-  categories:
-    - libs
-- repo: ubuntu_26_10
-  subrepo: stonking/main
-  srcname: qpdf
-  binnames:
-    - libqpdf30
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 12.4.1
-  origversion: 12.4.1-1
-  status: outdated
-  maintainers:
-    - qjb@debian.org
   categories:
     - libs
 - repo: ubuntu_27_04
@@ -2743,6 +2625,19 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: qpdf
+  binname: qpdf
+  visiblename: qpdf
+  version: 12.4.2
+  origversion: 12.4.2_1
+  status: newest
+  summary: Content-Preserving PDF Transformation System
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - Apache-2.0
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: qpdf
   binname: libqpdf
   visiblename: libqpdf
   version: 12.4.2
@@ -2762,19 +2657,6 @@
   origversion: 12.4.2_1
   status: newest
   summary: Content-Preserving PDF Transformation System - development files
-  maintainers:
-    - orphan@voidlinux.org
-  licenses:
-    - Apache-2.0
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: qpdf
-  binname: qpdf
-  visiblename: qpdf
-  version: 12.4.2
-  origversion: 12.4.2_1
-  status: newest
-  summary: Content-Preserving PDF Transformation System
   maintainers:
     - orphan@voidlinux.org
   licenses:
@@ -2807,49 +2689,29 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/main
-  srcname: qpdf
-  binnames:
-    - libqpdf17
-    - libqpdf-dev
-    - qpdf
-  visiblename: qpdf
-  version: 6.0.0
-  origversion: 6.0.0-2
-  status: legacy
-  maintainers:
-    - qjb@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
+- repo: openeuler_20_03_lts_sp3
   srcname: qpdf
   visiblename: qpdf
-  version: 7.1.1
-  origversion: 7.1.1-10.el8
+  version: 8.4.2
+  origversion: 8.4.2-3.oe1
   status: outdated
-  summary: Command-line tools and library for transforming PDF files
-  maintainers:
-    - packager@cloudlinux.com
+  summary: A command-line program to transform PDF files
   licenses:
     - (Artistic 2.0 or ASL 2.0) and MIT
   categories:
     - Unspecified
   vulnerable: true
-- repo: centos_7
-  subrepo: os
+- repo: openeuler_20_03_lts_sp4
   srcname: qpdf
   visiblename: qpdf
-  version: 5.0.1
-  origversion: 5.0.1-4.el7
+  version: 8.4.2
+  origversion: 8.4.2-4.oe2003sp4
   status: outdated
-  summary: Command-line tools and library for transforming PDF files
+  summary: A command-line program to transform PDF files
   licenses:
-    - Artistic 2.0 and MIT
+    - (Artistic 2.0 or ASL 2.0) and MIT
   categories:
-    - System Environment/Base
+    - Unspecified
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -2949,6 +2811,21 @@
   origversion: 6.0.0-1
   status: outdated
   vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: qpdf
+  visiblename: qpdf
+  version: 7.1.1
+  origversion: 7.1.1-10.el8
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  maintainers:
+    - packager@cloudlinux.com
+  licenses:
+    - (Artistic 2.0 or ASL 2.0) and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: amazon_2
   srcname: qpdf
   visiblename: qpdf
@@ -2990,6 +2867,19 @@
   visiblename: qpdf
   version: 5.0.1
   origversion: 5.0.1-4.amzn2.0.2
+  status: outdated
+  summary: Command-line tools and library for transforming PDF files
+  licenses:
+    - Artistic 2.0 and MIT
+  categories:
+    - System Environment/Base
+  vulnerable: true
+- repo: centos_7
+  subrepo: os
+  srcname: qpdf
+  visiblename: qpdf
+  version: 5.0.1
+  origversion: 5.0.1-4.el7
   status: outdated
   summary: Command-line tools and library for transforming PDF files
   licenses:
@@ -3123,30 +3013,6 @@
   version: 6.0.0
   origversion: null
   status: outdated
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp3
-  srcname: qpdf
-  visiblename: qpdf
-  version: 8.4.2
-  origversion: 8.4.2-3.oe1
-  status: outdated
-  summary: A command-line program to transform PDF files
-  licenses:
-    - (Artistic 2.0 or ASL 2.0) and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp4
-  srcname: qpdf
-  visiblename: qpdf
-  version: 8.4.2
-  origversion: 8.4.2-4.oe2003sp4
-  status: outdated
-  summary: A command-line program to transform PDF files
-  licenses:
-    - (Artistic 2.0 or ASL 2.0) and MIT
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: openeuler_22_03_lts_sp1
   srcname: qpdf
@@ -3387,6 +3253,22 @@
   categories:
     - libs
   vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/main
+  srcname: qpdf
+  binnames:
+    - libqpdf17
+    - libqpdf-dev
+    - qpdf
+  visiblename: qpdf
+  version: 6.0.0
+  origversion: 6.0.0-2
+  status: legacy
+  maintainers:
+    - qjb@debian.org
+  categories:
+    - libs
+  vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic-updates/main
   srcname: qpdf
@@ -3452,23 +3334,6 @@
     - libs
   vulnerable: true
 - repo: ubuntu_24_04
-  subrepo: noble-updates/main
-  srcname: qpdf
-  binnames:
-    - libqpdf29t64
-    - libqpdf-dev
-    - qpdf
-    - qpdf-doc
-  visiblename: qpdf
-  version: 11.9.0
-  origversion: 11.9.0-1.1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - libs
-  vulnerable: true
-- repo: ubuntu_24_04
   subrepo: noble/main
   srcname: qpdf
   binnames:
@@ -3479,6 +3344,23 @@
   visiblename: qpdf
   version: 11.9.0
   origversion: 11.9.0-1.1build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - libs
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble-updates/main
+  srcname: qpdf
+  binnames:
+    - libqpdf29t64
+    - libqpdf-dev
+    - qpdf
+    - qpdf-doc
+  visiblename: qpdf
+  version: 11.9.0
+  origversion: 11.9.0-1.1ubuntu0.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
