@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,638 · **Forks**: 425 · **Open issues**: 840 · **Contributors**: 61
+- **Stars**: 5,640 · **Forks**: 425 · **Open issues**: 840 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 708 · **Open PRs**: 34 · **Closed issues**: 694 · **Open issues**: 146 · **Commits**: 4899
+- **Releases**: 64 · **Merged PRs**: 708 · **Open PRs**: 36 · **Closed issues**: 694 · **Open issues**: 146 · **Commits**: 4899
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 9 | 2 | 4 | 7 | 27 |
-| last60d | 2026-10-02 | 0 | 15 | 5 | 7 | 10 | 36 |
-| 90d | 2026-09-02 | 1 | 24 | 5 | 9 | 12 | 40 |
-| last180d | 2026-06-04 | 3 | 46 | 10 | 15 | 17 | 91 |
-| 360d | 2025-12-06 | 7 | 106 | 16 | 31 | 22 | 168 |
-| last720d | 2024-12-11 | 12 | 320 | 23 | 67 | 43 | 1191 |
+| 30d | 2026-11-02 | 0 | 9 | 4 | 4 | 7 | 27 |
+| last60d | 2026-10-03 | 0 | 15 | 7 | 6 | 10 | 36 |
+| 90d | 2026-09-03 | 1 | 24 | 7 | 9 | 12 | 40 |
+| last180d | 2026-06-05 | 3 | 46 | 12 | 15 | 17 | 91 |
+| 360d | 2025-12-07 | 7 | 106 | 18 | 31 | 22 | 168 |
+| last720d | 2024-12-12 | 12 | 320 | 25 | 67 | 43 | 1191 |
 
 ## Release assets
 
@@ -96,7 +96,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **245** distros on [repology.org](https://repology.org/project/qpdf). **74** are ✅ on the latest upstream release, **157** are ⚠️ on an older version.
+Reported by **247** distros on [repology.org](https://repology.org/project/qpdf). **72** are ✅ on the latest upstream release, **161** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -122,4 +122,4 @@ Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:09:23Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:51:35Z._
