@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,648 · **Forks**: 425 · **Open issues**: 842 · **Contributors**: 63
+- **Stars**: 5,652 · **Forks**: 426 · **Open issues**: 844 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 712 · **Open PRs**: 36 · **Closed issues**: 696 · **Open issues**: 146 · **Commits**: 4907
+- **Releases**: 65 · **Merged PRs**: 712 · **Open PRs**: 37 · **Closed issues**: 696 · **Open issues**: 148 · **Commits**: 4907
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 12 | 4 | 5 | 4 | 31 |
-| last60d | 2026-10-10 | 1 | 19 | 7 | 8 | 10 | 41 |
-| 90d | 2026-09-10 | 2 | 21 | 7 | 10 | 12 | 44 |
-| last180d | 2026-06-12 | 4 | 47 | 10 | 17 | 16 | 89 |
-| 360d | 2025-12-14 | 8 | 106 | 18 | 32 | 22 | 171 |
-| last720d | 2024-12-19 | 13 | 323 | 25 | 68 | 43 | 1197 |
+| 30d | 2026-11-10 | 1 | 12 | 5 | 5 | 6 | 31 |
+| last60d | 2026-10-11 | 1 | 19 | 8 | 8 | 12 | 41 |
+| 90d | 2026-09-11 | 2 | 21 | 8 | 10 | 14 | 44 |
+| last180d | 2026-06-13 | 4 | 45 | 11 | 17 | 18 | 89 |
+| 360d | 2025-12-15 | 8 | 106 | 19 | 32 | 24 | 171 |
+| last720d | 2024-12-20 | 13 | 323 | 26 | 68 | 45 | 1197 |
 
 ## Release assets
 
@@ -94,25 +94,6 @@ Lowest-scoring checks:
 | [qpdf-12.4.3.tar.gz.asc](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.tar.gz.asc) | 833 B | `other` |
 | [vcpkg.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/vcpkg.zip) | 167.2 MiB | `other` |
 
-## Distribution status
-
-Reported by **257** distros on [repology.org](https://repology.org/project/qpdf). **47** are ✅ on the latest upstream release, **195** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `12.4.3` | ✅ latest |
-| Debian 14 | `12.4.2` | ⚠️ outdated |
-| Debian 13 | `12.2.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `12.3.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `11.9.0` | ⚠️ outdated |
-| Arch | `12.4.3` | ✅ latest |
-| Homebrew | `12.4.3` | ✅ latest |
-| Fedora rawhide | `12.4.2` | ⚠️ outdated |
-| Nix unstable | `12.4.2` | ⚠️ outdated |
-| Void | `12.4.2` | ⚠️ outdated |
-| Alpine edge | `12.4.3` | ✅ latest |
-| openSUSE Tumbleweed | `12.4.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `qpdf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -122,4 +103,4 @@ Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T10:30:41Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T13:48:19Z._
