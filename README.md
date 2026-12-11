@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,652 · **Forks**: 426 · **Open issues**: 844 · **Contributors**: 63
+- **Stars**: 5,657 · **Forks**: 428 · **Open issues**: 845 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 712 · **Open PRs**: 37 · **Closed issues**: 696 · **Open issues**: 148 · **Commits**: 4907
+- **Releases**: 65 · **Merged PRs**: 712 · **Open PRs**: 38 · **Closed issues**: 696 · **Open issues**: 149 · **Commits**: 4907
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 12 | 5 | 5 | 6 | 31 |
-| last60d | 2026-10-11 | 1 | 19 | 8 | 8 | 12 | 41 |
-| 90d | 2026-09-11 | 2 | 21 | 8 | 10 | 14 | 44 |
-| last180d | 2026-06-13 | 4 | 45 | 11 | 17 | 18 | 89 |
-| 360d | 2025-12-15 | 8 | 106 | 19 | 32 | 24 | 171 |
-| last720d | 2024-12-20 | 13 | 323 | 26 | 68 | 45 | 1197 |
+| 30d | 2026-11-11 | 1 | 12 | 6 | 5 | 7 | 31 |
+| last60d | 2026-10-12 | 1 | 19 | 9 | 8 | 13 | 41 |
+| 90d | 2026-09-12 | 2 | 21 | 9 | 10 | 15 | 44 |
+| last180d | 2026-06-14 | 4 | 45 | 12 | 17 | 19 | 89 |
+| 360d | 2025-12-16 | 8 | 106 | 20 | 32 | 25 | 171 |
+| last720d | 2024-12-21 | 13 | 323 | 27 | 68 | 46 | 1197 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:48:19Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:18:32Z._
