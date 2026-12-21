@@ -14,14 +14,14 @@ x install qpdf
 
 ## Code insight
 
-Total: **101,797** lines of code across **504** files in the top 5 languages.
+Total: **102,095** lines of code across **504** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 50,494 | 3,850 | 5,710 | 191 |
-| Json | 14,809 | 0 | 2 | 154 |
-| CppHeader | 13,447 | 5,266 | 2,447 | 128 |
-| ReStructuredText | 10,508 | 0 | 3,135 | 20 |
+| Cpp | 50,763 | 3,882 | 5,730 | 191 |
+| Json | 14,811 | 0 | 2 | 154 |
+| CppHeader | 13,449 | 5,279 | 2,448 | 128 |
+| ReStructuredText | 10,529 | 0 | 3,141 | 20 |
 | C | 2,735 | 325 | 272 | 11 |
 
 ## OpenSSF Scorecard
@@ -42,57 +42,57 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v12.4.3` (2026-12-05)
-- **Last commit**: 2026-12-14
+- **Latest**: `v12.4.4` (2026-12-20)
+- **Last commit**: 2026-12-20
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 5,684 · **Forks**: 435 · **Open issues**: 855 · **Contributors**: 63
+- **Stars**: 5,686 · **Forks**: 435 · **Open issues**: 860 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 714 · **Open PRs**: 51 · **Closed issues**: 697 · **Open issues**: 158 · **Commits**: 4928
+- **Releases**: 66 · **Merged PRs**: 719 · **Open PRs**: 47 · **Closed issues**: 701 · **Open issues**: 159 · **Commits**: 4950
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 12 | 19 | 4 | 14 | 27 |
-| last60d | 2026-10-21 | 1 | 18 | 22 | 8 | 20 | 53 |
-| 90d | 2026-09-21 | 2 | 23 | 22 | 11 | 23 | 61 |
-| last180d | 2026-06-23 | 4 | 46 | 23 | 17 | 26 | 108 |
-| 360d | 2025-12-25 | 8 | 104 | 33 | 32 | 34 | 183 |
-| last720d | 2024-12-30 | 13 | 325 | 39 | 68 | 54 | 1218 |
+| 30d | 2026-11-21 | 2 | 17 | 15 | 7 | 16 | 44 |
+| last60d | 2026-10-22 | 2 | 22 | 18 | 12 | 21 | 70 |
+| 90d | 2026-09-22 | 3 | 28 | 18 | 15 | 23 | 78 |
+| last180d | 2026-06-24 | 5 | 51 | 19 | 21 | 27 | 125 |
+| 360d | 2025-12-26 | 9 | 108 | 29 | 36 | 35 | 200 |
+| last720d | 2024-12-31 | 14 | 330 | 35 | 72 | 55 | 1240 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [qpdf-12.4.3-aarch64.AppImage](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-aarch64.AppImage) | 9.2 MiB | `other` |
-| [qpdf-12.4.3-aarch64.AppImage.zsync](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-aarch64.AppImage.zsync) | 32.5 KiB | `other` |
-| [qpdf-12.4.3-bin-linux-aarch64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-bin-linux-aarch64.zip) | 3.7 MiB | `native/linux/arm64` |
-| [qpdf-12.4.3-bin-linux-x86_64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-bin-linux-x86_64.zip) | 3.9 MiB | `native/linux/x64` |
-| [qpdf-12.4.3-bin-macos-arm64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-bin-macos-arm64.zip) | 3.1 MiB | `native/darwin/arm64` |
-| [qpdf-12.4.3-bin-macos-x86_64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-bin-macos-x86_64.zip) | 2.8 MiB | `native/darwin/x64` |
-| [qpdf-12.4.3-doc.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-doc.zip) | 15.9 MiB | `other` |
-| [qpdf-12.4.3-mingw32.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw32.exe) | 11.5 MiB | `other` |
-| [qpdf-12.4.3-mingw32.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw32.zip) | 23.0 MiB | `other` |
-| [qpdf-12.4.3-mingw64.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw64.exe) | 11.3 MiB | `other` |
-| [qpdf-12.4.3-mingw64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw64.zip) | 22.9 MiB | `other` |
-| [qpdf-12.4.3-msvc-arm64.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-msvc-arm64.exe) | 13.5 MiB | `native/win/arm64` |
-| [qpdf-12.4.3-msvc-arm64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-msvc-arm64.zip) | 28.0 MiB | `native/win/arm64` |
-| [qpdf-12.4.3-msvc32.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-msvc32.exe) | 11.5 MiB | `native/win/x64` |
-| [qpdf-12.4.3-msvc32.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-msvc32.zip) | 24.5 MiB | `native/win/x64` |
-| [qpdf-12.4.3-msvc64.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-msvc64.exe) | 12.9 MiB | `native/win/x64` |
-| [qpdf-12.4.3-msvc64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-msvc64.zip) | 26.8 MiB | `native/win/x64` |
-| [qpdf-12.4.3-x86_64.AppImage](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-x86_64.AppImage) | 9.5 MiB | `other` |
-| [qpdf-12.4.3-x86_64.AppImage.zsync](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-x86_64.AppImage.zsync) | 33.5 KiB | `other` |
-| [qpdf-12.4.3.sha256](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.sha256) | 2.8 KiB | `other` |
-| [qpdf-12.4.3.sha256.sigstore](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.sha256.sigstore) | 6.1 KiB | `other` |
-| [qpdf-12.4.3.tar.gz](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.tar.gz) | 18.8 MiB | `native/unknown` |
-| [qpdf-12.4.3.tar.gz.asc](https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.tar.gz.asc) | 833 B | `other` |
-| [vcpkg.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.3/vcpkg.zip) | 167.2 MiB | `other` |
+| [qpdf-12.4.4-aarch64.AppImage](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-aarch64.AppImage) | 9.3 MiB | `other` |
+| [qpdf-12.4.4-aarch64.AppImage.zsync](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-aarch64.AppImage.zsync) | 32.6 KiB | `other` |
+| [qpdf-12.4.4-bin-linux-aarch64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-bin-linux-aarch64.zip) | 3.7 MiB | `native/linux/arm64` |
+| [qpdf-12.4.4-bin-linux-x86_64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-bin-linux-x86_64.zip) | 3.9 MiB | `native/linux/x64` |
+| [qpdf-12.4.4-bin-macos-arm64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-bin-macos-arm64.zip) | 3.1 MiB | `native/darwin/arm64` |
+| [qpdf-12.4.4-bin-macos-x86_64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-bin-macos-x86_64.zip) | 2.8 MiB | `native/darwin/x64` |
+| [qpdf-12.4.4-doc.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-doc.zip) | 6.7 MiB | `other` |
+| [qpdf-12.4.4-mingw32.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-mingw32.exe) | 9.5 MiB | `other` |
+| [qpdf-12.4.4-mingw32.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-mingw32.zip) | 13.8 MiB | `other` |
+| [qpdf-12.4.4-mingw64.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-mingw64.exe) | 9.3 MiB | `other` |
+| [qpdf-12.4.4-mingw64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-mingw64.zip) | 13.7 MiB | `other` |
+| [qpdf-12.4.4-msvc-arm64.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc-arm64.exe) | 11.6 MiB | `native/win/arm64` |
+| [qpdf-12.4.4-msvc-arm64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc-arm64.zip) | 18.8 MiB | `native/win/arm64` |
+| [qpdf-12.4.4-msvc32.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc32.exe) | 9.6 MiB | `native/win/x64` |
+| [qpdf-12.4.4-msvc32.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc32.zip) | 15.3 MiB | `native/win/x64` |
+| [qpdf-12.4.4-msvc64.exe](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc64.exe) | 11.0 MiB | `native/win/x64` |
+| [qpdf-12.4.4-msvc64.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc64.zip) | 17.6 MiB | `native/win/x64` |
+| [qpdf-12.4.4-x86_64.AppImage](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-x86_64.AppImage) | 9.5 MiB | `other` |
+| [qpdf-12.4.4-x86_64.AppImage.zsync](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-x86_64.AppImage.zsync) | 33.6 KiB | `other` |
+| [qpdf-12.4.4.sha256](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4.sha256) | 2.8 KiB | `other` |
+| [qpdf-12.4.4.sha256.sigstore](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4.sha256.sigstore) | 6.2 KiB | `other` |
+| [qpdf-12.4.4.tar.gz](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4.tar.gz) | 18.9 MiB | `native/unknown` |
+| [qpdf-12.4.4.tar.gz.asc](https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4.tar.gz.asc) | 833 B | `other` |
+| [vcpkg.zip](https://github.com/qpdf/qpdf/releases/download/v12.4.4/vcpkg.zip) | 167.2 MiB | `other` |
 
 ## Improve this data
 
@@ -103,4 +103,4 @@ Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:17:01Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:46:01Z._
