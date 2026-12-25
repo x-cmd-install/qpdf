@@ -14,7 +14,7 @@ x install qpdf
 
 ## Code insight
 
-Total: **102,095** lines of code across **504** files in the top 5 languages.
+Total: **102,097** lines of code across **504** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v12.4.4` (2026-12-20)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-25
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 5,703 · **Forks**: 441 · **Open issues**: 860 · **Contributors**: 64
+- **Stars**: 5,705 · **Forks**: 440 · **Open issues**: 860 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 718 · **Open PRs**: 59 · **Closed issues**: 701 · **Open issues**: 159 · **Commits**: 4950
+- **Releases**: 66 · **Merged PRs**: 719 · **Open PRs**: 59 · **Closed issues**: 701 · **Open issues**: 159 · **Commits**: 4953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 14 | 27 | 6 | 16 | 44 |
-| last60d | 2026-10-25 | 2 | 20 | 29 | 12 | 20 | 70 |
-| 90d | 2026-09-25 | 3 | 26 | 30 | 15 | 23 | 78 |
-| last180d | 2026-06-27 | 5 | 50 | 31 | 20 | 26 | 125 |
-| 360d | 2025-12-29 | 9 | 106 | 41 | 36 | 35 | 200 |
-| last720d | 2025-01-03 | 14 | 329 | 47 | 72 | 54 | 1240 |
+| 30d | 2026-11-25 | 2 | 15 | 27 | 6 | 16 | 46 |
+| last60d | 2026-10-26 | 2 | 21 | 29 | 11 | 20 | 72 |
+| 90d | 2026-09-26 | 3 | 26 | 30 | 15 | 23 | 80 |
+| last180d | 2026-06-28 | 5 | 51 | 31 | 20 | 26 | 127 |
+| 360d | 2025-12-30 | 9 | 107 | 41 | 36 | 35 | 202 |
+| last720d | 2025-01-04 | 14 | 330 | 47 | 72 | 54 | 1243 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:29:15Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:13:20Z._
