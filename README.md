@@ -14,14 +14,14 @@ x install qpdf
 
 ## Code insight
 
-Total: **102,097** lines of code across **504** files in the top 5 languages.
+Total: **101,992** lines of code across **505** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 50,763 | 3,882 | 5,730 | 191 |
-| Json | 14,811 | 0 | 2 | 154 |
-| CppHeader | 13,449 | 5,279 | 2,448 | 128 |
-| ReStructuredText | 10,529 | 0 | 3,141 | 20 |
+| Json | 14,820 | 0 | 2 | 155 |
+| CppHeader | 13,448 | 5,288 | 2,449 | 128 |
+| ReStructuredText | 10,415 | 0 | 3,099 | 20 |
 | C | 2,735 | 325 | 272 | 11 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v12.4.4` (2026-12-20)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-28
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 5,716 · **Forks**: 443 · **Open issues**: 861 · **Contributors**: 64
+- **Stars**: 5,718 · **Forks**: 444 · **Open issues**: 861 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 719 · **Open PRs**: 62 · **Closed issues**: 701 · **Open issues**: 160 · **Commits**: 4954
+- **Releases**: 66 · **Merged PRs**: 720 · **Open PRs**: 62 · **Closed issues**: 701 · **Open issues**: 160 · **Commits**: 4960
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 11 | 30 | 5 | 17 | 42 |
-| last60d | 2026-10-29 | 2 | 20 | 30 | 11 | 21 | 72 |
-| 90d | 2026-09-29 | 2 | 26 | 33 | 14 | 24 | 81 |
-| last180d | 2026-07-01 | 5 | 51 | 34 | 20 | 27 | 128 |
-| 360d | 2026-01-02 | 9 | 106 | 44 | 36 | 36 | 203 |
-| last720d | 2025-01-07 | 14 | 329 | 50 | 71 | 55 | 1243 |
+| 30d | 2026-11-29 | 2 | 12 | 30 | 5 | 17 | 47 |
+| last60d | 2026-10-30 | 2 | 21 | 30 | 11 | 21 | 77 |
+| 90d | 2026-09-30 | 2 | 27 | 33 | 14 | 24 | 86 |
+| last180d | 2026-07-02 | 5 | 52 | 34 | 20 | 27 | 133 |
+| 360d | 2026-01-03 | 9 | 107 | 44 | 36 | 36 | 208 |
+| last720d | 2025-01-08 | 14 | 330 | 50 | 71 | 55 | 1249 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for qpdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:28:31Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:31:24Z._
